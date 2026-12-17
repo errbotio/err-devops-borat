@@ -4,3 +4,9 @@ Module = devops_borat
 
 [Documentation]
 Description = displays a random @DEVOPS_BORAT quote
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
